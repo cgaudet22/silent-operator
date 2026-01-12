@@ -1,0 +1,127 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# Environment variables and secrets
+.env
+.env.local
+*.env
+youtube_token.json
+youtube_credentials.json
+
+# Kokoro TTS models (too large for git - MUST EXCLUDE)
+models/kokoro-v1.0.onnx
+models/voices-v1.0.bin
+models/kokoro.onnx
+models/*.onnx
+models/*.bin
+sleep_pipeline/models/*.onnx
+sleep_pipeline/models/*.bin
+kokoro-v1.0.onnx
+voices-v1.0.bin
+kokoro.onnx
+*.onnx
+*.bin
+
+# Large executables and installers (MUST EXCLUDE)
+*.exe
+*.7z
+*.zip
+*.dmg
+*.pkg
+sleep_pipeline/Claude Setup.exe
+sleep_pipeline/**/*.exe
+Claude Setup.exe
+Git-*.exe
+ffmpeg*.exe
+ffmpeg*.7z
+ffmpeg*.zip
+VSCodeUserSetup*.exe
+Cursor.exe
+node.exe
+
+# Generated content
+sleep_pipeline/assets/audio_speech/*.wav
+sleep_pipeline/assets/temp_video/*.mp4
+sleep_pipeline/output/*.mp4
+sleep_pipeline/output/script.json
+sleep_pipeline/output/*.json
+sleep_pipeline/output/*.txt
+sleep_pipeline/output/*.png
+sleep_pipeline/output/*.jpg
+products/audio/*.mp3
+products/audio/*.wav
+products/videos/*.mp4
+temp_frames/*.png
+
+# Pipeline state
+sleep_pipeline/output/pipeline_state.json
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Large media files
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.mp3
+*.wav
+*.flac
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+temp_chunks/
+sleep_pipeline/assets/temp_chunks/
+
+# Cursor IDE files (too large)
+cursor/
+cursor_*/
+
+# Exclude unrelated projects
+Silent operator/
+automation/
+YouTube/
+docs/
+data/
+temp_frames/
+products/
+scripts/
+Google Gemini sleep domination*
+*.docx
+*.html
+Recording*.mp4
+Monetizing*.mp4
+batch_generator*.py
+test_*.py
+find_voices.py
+daily_automation.py
+sleep_video_generator.py
+video_assembler*.py
+cleaned_sleep_pipeline.docx
